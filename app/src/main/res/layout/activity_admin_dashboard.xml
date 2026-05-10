@@ -1,0 +1,31 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/txtProducts"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Productos"/>
+
+    <TextView
+        android:id="@+id/txtUsers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Usuarios"/>
+
+    <TextView
+        android:id="@+id/txtOrders"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pedidos pendientes"/>
+
+    <TextView
+        android:id="@+id/txtApproved"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pedidos aprobados"/>
+
+</LinearLayout>

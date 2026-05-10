@@ -1,0 +1,5 @@
+<resources>
+    <string name="product_name">Nombre del producto</string>
+    <string name="product_price">Precio</string>
+    <string name="save_changes">Guardar cambios</string>
+</resources>
