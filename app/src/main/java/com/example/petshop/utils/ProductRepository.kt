@@ -1,6 +1,5 @@
 package com.example.petshop.utils
 
-import com.example.petshop.R
 import com.example.petshop.models.Product
 
 object ProductRepository {
@@ -8,21 +7,24 @@ object ProductRepository {
     private val productList = mutableListOf(
 
         Product(
+            1,
             "Concentrado Premium",
-            "$80.000",
-            R.drawable.ic_pet
+            80000.0,
+            10
         ),
 
         Product(
+            2,
             "Juguete para perro",
-            "$25.000",
-            R.drawable.ic_pet
+            25000.0,
+            15
         ),
 
         Product(
+            3,
             "Cama para gato",
-            "$120.000",
-            R.drawable.ic_pet
+            120000.0,
+            5
         )
     )
 

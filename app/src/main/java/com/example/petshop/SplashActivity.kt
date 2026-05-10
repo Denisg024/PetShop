@@ -1,10 +1,11 @@
-package com.example.petshop
+package com.example.petshop.activities
 
 import android.content.Intent
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import androidx.appcompat.app.AppCompatActivity
+import com.example.petshop.R
 
 class SplashActivity : AppCompatActivity() {
 

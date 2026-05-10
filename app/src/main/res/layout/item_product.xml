@@ -4,62 +4,26 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="vertical"
-    android:padding="12dp"
-    android:background="#FFFFFF"
-    android:layout_marginBottom="16dp">
-
-    <ImageView
-        android:id="@+id/imgProducto"
-        android:layout_width="match_parent"
-        android:layout_height="180dp"
-        android:scaleType="centerCrop"
-        android:src="@drawable/ic_pet" />
+    android:padding="12dp">
 
     <TextView
-        android:id="@+id/txtNombre"
+        android:id="@+id/txtName"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Producto"
-        android:textSize="20sp"
-        android:textStyle="bold"
-        android:layout_marginTop="10dp" />
+        android:textSize="18sp"
+        android:textStyle="bold" />
 
     <TextView
-        android:id="@+id/txtPrecio"
+        android:id="@+id/txtPrice"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="$0"
-        android:textSize="18sp"
-        android:textColor="#4CAF50"
-        android:layout_marginTop="4dp" />
+        android:text="$0" />
 
-    <Button
-        android:id="@+id/btnComprar"
-        android:layout_width="match_parent"
+    <TextView
+        android:id="@+id/txtStock"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Agregar al carrito"
-        android:layout_marginTop="10dp" />
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center"
-        android:layout_marginTop="10dp">
-
-        <Button
-            android:id="@+id/btnEdit"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Editar" />
-
-        <Button
-            android:id="@+id/btnDelete"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Eliminar"
-            android:layout_marginStart="12dp" />
-
-    </LinearLayout>
+        android:text="Stock: 0" />
 
 </LinearLayout>
